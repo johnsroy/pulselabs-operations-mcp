@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "software.pulselabs.operations/answerquill",
+  "title": "AnswerQuill · Review article sourcing",
+  "description": "Review article sourcing with AnswerQuill using supplied data. No account access.",
+  "version": "1.0.0",
+  "websiteUrl": "https://operations.pulselabs.software/creator-tools/#answerquill",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://operations.pulselabs.software/api/extensions/answerquill"
+    }
+  ]
+}

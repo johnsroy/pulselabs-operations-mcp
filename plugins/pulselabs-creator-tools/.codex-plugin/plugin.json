@@ -1,0 +1,40 @@
+{
+  "name": "pulselabs-creator-tools",
+  "version": "1.0.0",
+  "description": "Eight read-only tools for presentation planning, source reviews, caption search, video checks, accessible motion, headshot preparation, feedback and group cards.",
+  "author": {
+    "name": "PulseLabs Software",
+    "url": "https://www.pulselabs.software"
+  },
+  "homepage": "https://operations.pulselabs.software/creator-tools/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PulseLabs Creator Tools",
+    "shortDescription": "Plan and review creative work",
+    "longDescription": "Eight read-only tools for presentation planning, source reviews, caption search, video checks, accessible motion, headshot preparation, feedback and group cards.",
+    "developerName": "PulseLabs Software",
+    "category": "Productivity",
+    "capabilities": [
+      "Plan a timed slide deck",
+      "Review article sourcing",
+      "Prepare a headshot shoot",
+      "Find caption timestamps",
+      "Check launch cut readiness",
+      "Check reduced motion support",
+      "Prioritize product feedback",
+      "Plan a group card"
+    ],
+    "supportURL": "https://operations.pulselabs.software/privacy.html",
+    "websiteURL": "https://operations.pulselabs.software/creator-tools/",
+    "privacyPolicyURL": "https://operations.pulselabs.software/privacy.html",
+    "termsOfServiceURL": "https://operations.pulselabs.software/privacy.html",
+    "defaultPrompt": [
+      "Help me fit my slides into a ten-minute talk.",
+      "Check a sample article for missing sources.",
+      "Help me prioritize a product feedback list."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

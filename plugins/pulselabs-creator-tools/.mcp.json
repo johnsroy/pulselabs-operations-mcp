@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pulselabs-creator-tools": {
+      "type": "http",
+      "url": "https://operations.pulselabs.software/api/extensions/all"
+    }
+  }
+}

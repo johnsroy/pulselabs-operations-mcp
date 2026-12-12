@@ -1,0 +1,10 @@
+{
+  "name": "pulselabs-creator-tools",
+  "description": "Eight read-only tools for presentation planning, source reviews, caption search, video checks, accessible motion, headshot preparation, feedback and group cards.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PulseLabs Software"
+  },
+  "privacyPolicyUrl": "https://operations.pulselabs.software/privacy.html",
+  "homepage": "https://operations.pulselabs.software/creator-tools/"
+}

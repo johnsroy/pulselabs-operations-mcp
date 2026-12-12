@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "software.pulselabs.operations/pulseportrait",
+  "title": "PulsePortrait · Prepare a headshot shoot",
+  "description": "Prepare a headshot shoot with PulsePortrait using supplied data. No account access.",
+  "version": "1.0.0",
+  "websiteUrl": "https://operations.pulselabs.software/creator-tools/#pulseportrait",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://operations.pulselabs.software/api/extensions/pulseportrait"
+    }
+  ]
+}

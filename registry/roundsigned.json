@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "software.pulselabs.operations/roundsigned",
+  "title": "RoundSigned · Plan a group card",
+  "description": "Plan a group card with RoundSigned using supplied data. No account access.",
+  "version": "1.0.0",
+  "websiteUrl": "https://operations.pulselabs.software/creator-tools/#roundsigned",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://operations.pulselabs.software/api/extensions/roundsigned"
+    }
+  ]
+}

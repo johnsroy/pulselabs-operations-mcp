@@ -4,13 +4,18 @@
     "name": "PulseLabs Software"
   },
   "metadata": {
-    "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products."
+    "description": "18 read-only tools for 13 PulseLabs products across Operations and Creator Tools."
   },
   "plugins": [
     {
       "name": "pulselabs-operations",
       "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products.",
       "source": "./plugins/pulselabs-operations"
+    },
+    {
+      "name": "pulselabs-creator-tools",
+      "description": "Eight read-only tools for presentation planning, source reviews, caption search, video checks, accessible motion, headshot preparation, feedback and group cards.",
+      "source": "./plugins/pulselabs-creator-tools"
     }
   ]
 }
