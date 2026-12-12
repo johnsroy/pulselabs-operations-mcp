@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pulselabs-operations": {
+      "type": "http",
+      "url": "https://operations.pulselabs.software/api/mcp"
+    }
+  }
+}

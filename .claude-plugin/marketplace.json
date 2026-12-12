@@ -1,0 +1,16 @@
+{
+  "name": "pulselabs",
+  "owner": {
+    "name": "PulseLabs Software"
+  },
+  "metadata": {
+    "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products."
+  },
+  "plugins": [
+    {
+      "name": "pulselabs-operations",
+      "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products.",
+      "source": "./plugins/pulselabs-operations"
+    }
+  ]
+}

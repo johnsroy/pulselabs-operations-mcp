@@ -1,0 +1,34 @@
+{
+  "name": "pulselabs-operations",
+  "version": "1.0.0",
+  "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products.",
+  "author": {
+    "name": "PulseLabs Software"
+  },
+  "homepage": "https://operations.pulselabs.software/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PulseLabs Operations",
+    "shortDescription": "Review operational exceptions",
+    "longDescription": "Review anonymous operational data with ten read-only checks for five PulseLabs products.",
+    "developerName": "PulseLabs Software",
+    "category": "Productivity",
+    "capabilities": [
+      "SheetSense Month-end close",
+      "TrailNudge Release review",
+      "BlurVault Evidence review",
+      "SignSteady Fleet operations",
+      "FormWhisper Scope approval"
+    ],
+    "supportURL": "https://operations.pulselabs.software/privacy.html",
+    "websiteURL": "https://operations.pulselabs.software/",
+    "privacyPolicyURL": "https://operations.pulselabs.software/privacy.html",
+    "termsOfServiceURL": "https://operations.pulselabs.software/privacy.html",
+    "defaultPrompt": [
+      "Show a sample SheetSense close review.",
+      "Check a sample signage schedule for gaps.",
+      "Review a sample project scope change."
+    ]
+  }
+}

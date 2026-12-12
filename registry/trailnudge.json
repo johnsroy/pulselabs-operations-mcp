@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "software.pulselabs.operations/trailnudge",
+  "title": "TrailNudge Release review",
+  "description": "Rank broken onboarding tours after a release and identify the largest activation funnel losses.",
+  "version": "1.0.0",
+  "websiteUrl": "https://operations.pulselabs.software/trailnudge/",
+  "icons": [
+    {
+      "src": "https://operations.pulselabs.software/trailnudge.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://operations.pulselabs.software/api/trailnudge/mcp"
+    }
+  ]
+}

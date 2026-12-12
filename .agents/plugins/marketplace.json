@@ -1,0 +1,20 @@
+{
+  "name": "pulselabs",
+  "interface": {
+    "displayName": "PulseLabs Software"
+  },
+  "plugins": [
+    {
+      "name": "pulselabs-operations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pulselabs-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

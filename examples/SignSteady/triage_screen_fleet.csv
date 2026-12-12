@@ -1,0 +1,4 @@
+site,screen,minutesAgo,interval,expected,playing
+North,Window,46,5,Lunch,Lunch
+East,Counter,2,5,Lunch,Breakfast
+North,Lobby,1,5,News,News

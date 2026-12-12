@@ -1,0 +1,4 @@
+decision,role,required,state
+Budget ceiling,Sponsor,true,proposed
+Launch date,Delivery lead,true,missing
+Brand guide,Designer,false,confirmed

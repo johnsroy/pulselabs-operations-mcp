@@ -1,0 +1,4 @@
+asset,category,detected,covered,approvedVisible,reviewed
+Ticket 17,email,7,6,0,true
+Ticket 18,face,2,2,0,false
+Ticket 19,account,1,1,0,true

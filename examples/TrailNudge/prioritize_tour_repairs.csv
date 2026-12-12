@@ -1,0 +1,4 @@
+step,prior,priorMisses,attempts,misses
+Select plan,100,2,120,31
+Import,65,0,5,1
+Confirm,130,3,90,1

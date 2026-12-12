@@ -1,0 +1,9 @@
+{
+  "name": "pulselabs-operations",
+  "description": "Review anonymous operational data with ten read-only checks for five PulseLabs products.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PulseLabs Software"
+  },
+  "homepage": "https://operations.pulselabs.software/"
+}
